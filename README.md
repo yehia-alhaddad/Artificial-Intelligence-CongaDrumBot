@@ -1,4 +1,7 @@
-# Artificial Intelligence — CongaDrumBot
+# CongaDrumBot (Introduction to Artificial Intelligence)
 
-* Designed and deployed an interactive educational chatbot demonstrating semantic networking and natural language pathways.
-* Conducted rigorous User Acceptance Testing and satisfaction surveys to successfully refine the chatbot's conversational flow.
+AI chatbot project developed for the Introduction to Artificial Intelligence module.
+
+## Contents
+- `assignment/` — Chatbot implementation and supporting files.
+- `Chatbot papers/` — Reference research papers.
