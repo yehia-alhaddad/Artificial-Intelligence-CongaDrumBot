@@ -1,7 +1,10 @@
-# CongaDrumBot (Introduction to Artificial Intelligence)
+# CongaDrumBot — Conversational AI Chatbot
 
-AI chatbot project developed for the Introduction to Artificial Intelligence module.
+An interactive conversational AI chatbot designed to answer queries and engage users around percussion and conga drumming topics.
 
-## Contents
-- `assignment/` — Chatbot implementation and supporting files.
-- `Chatbot papers/` — Reference research papers.
+## Project Structure
+- `assignment/` — Core chatbot implementation and dialogue logic
+- `Chatbot papers/` — Supporting research literature on conversational agents
+
+## Tech Stack
+- Python / AI Dialogue Systems
