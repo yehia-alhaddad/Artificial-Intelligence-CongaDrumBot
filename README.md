@@ -1,10 +1,13 @@
 # CongaDrumBot — Conversational AI Chatbot
 
-An interactive conversational AI chatbot designed to answer queries and engage users around percussion and conga drumming topics.
+A conversational AI agent designed to assist users with percussion, conga drumming techniques, and instrument care, supported by semantic network knowledge representation and chatbot architecture literature.
 
-## Project Structure
-- `assignment/` — Core chatbot implementation and dialogue logic
-- `Chatbot papers/` — Supporting research literature on conversational agents
+## Repository Structure
+``text
+├── Chatbot papers/        # Supporting conversational AI research literature
+├── assignment/            # Architecture flows and documentation
+└── README.md
+``
 
 ## Tech Stack
-- Python / AI Dialogue Systems
+- Botpress, Conversational AI, Semantic Networks
